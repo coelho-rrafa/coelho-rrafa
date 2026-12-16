@@ -10,6 +10,7 @@ Trabalho com qualidade de software em sistemas complexos, unindo automação, va
 - Validação de regras de negócio e integrações
 - Banco de dados Oracle e SQL
 - Engenharia de contexto e instruções para agentes de IA
+- Refinamento e prontidão de US com DoR
 - Qualidade aplicada a modernização de sistemas
 
 ## Stack
@@ -18,6 +19,6 @@ Playwright · Cypress · Selenium · TypeScript · JavaScript · Ruby · Java ·
 
 ## Em construção
 
-Estou estruturando projetos públicos com dados sintéticos sobre IA aplicada a QA: contexto para agentes, skills por tarefa, fluxo em etapas com validação humana e economia de créditos.
+Estou estruturando projetos públicos com dados sintéticos sobre IA aplicada a QA: contexto para agentes, skills por tarefa para apoiar o dia a dia de QA — refinamento, análise de card, cenários, APIs, banco e automação — com validação humana nos pontos de decisão e economia de créditos.
 
 [LinkedIn](https://www.linkedin.com/in/rafael-coelho-815abb20a/)
