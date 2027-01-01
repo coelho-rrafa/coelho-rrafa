@@ -1,24 +1,15 @@
 # Rafael Coelho
 
-QA Sênior | Automação • APIs • Banco de Dados • IA
+QA Sênior com experiência como QA Lead. Trabalho com automação, APIs, banco de dados e modernização de sistemas legados, aplicando IA com método no processo de qualidade.
 
-Trabalho com qualidade de software em sistemas complexos, unindo automação, validação de APIs e banco de dados e uso estruturado de IA no processo de QA.
+## Provas públicas
 
-## Foco atual
-
-- Automação E2E e de APIs
-- Validação de regras de negócio e integrações
-- Banco de dados Oracle e SQL
-- Engenharia de contexto e instruções para agentes de IA
-- Refinamento e prontidão de US com DoR
-- Qualidade aplicada a modernização de sistemas
+- [Qualidade com Agentes](https://github.com/coelho-rrafa/qualidade-com-agentes) — método para trabalhar com agentes de IA: papel, handoff e decisão humana. Versão 1.0, com evals e baseline publicados.
+- [playwright-api-db-validation](https://github.com/coelho-rrafa/playwright-api-db-validation) — prova sintética de validação UI, API e banco no mesmo cenário, com evidência por cenário e CI.
+- [qa-ai-context-template](https://github.com/coelho-rrafa/qa-ai-context-template) — template de contexto e skills para QA com agente, base prática de onde o método foi abstraído.
 
 ## Stack
 
-Playwright · Cypress · Selenium · TypeScript · JavaScript · Ruby · Java · Cucumber/BDD · HTTParty · Postman · Oracle · SQL · Azure DevOps · CI/CD · GitHub Copilot
+Playwright · TypeScript · Cypress · Selenium · API/integração/E2E · Oracle PL/SQL · SQL · Azure DevOps · CI/CD
 
-## Em construção
-
-Estou estruturando projetos públicos com dados sintéticos sobre IA aplicada a QA: contexto para agentes, skills por tarefa para apoiar o dia a dia de QA — refinamento, análise de card, cenários, APIs, banco e automação — com validação humana nos pontos de decisão e economia de créditos.
-
-[LinkedIn](https://www.linkedin.com/in/rafael-coelho-815abb20a/)
+LinkedIn: https://www.linkedin.com/in/rafael-coelho-815abb20a
